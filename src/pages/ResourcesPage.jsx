@@ -48,18 +48,22 @@ const GROUPS = [
     title: "Outcome documents & submissions",
     rows: [
       {
-        resource: "Outcome Document 1 — Maanzoni",
-        type: "Outcome doc",
-        note: "From a #T2R / tri-sector session",
-        fileType: "",
-        downloadUrl: "",
+        resource:
+          "Beyond Geographical Risks: Proportionate and Risk-Based CFT Oversight of Non-Profits in Kenya",
+        type: "Outcome report",
+        note: "#T2R session, Maanzoni (Machakos County), 5 March 2026",
+        fileType: "PDF",
+        fileSize: "198 KB",
+        downloadUrl: "/documents/T2R-Maanzoni-Beyond-Geographical-Risks-Outcome-Report.pdf",
       },
       {
-        resource: "Outcome Document 2 — PBO Week",
-        type: "Outcome doc",
-        note: "PBO Week (15 April 2026)",
-        fileType: "",
-        downloadUrl: "",
+        resource:
+          "FATF Recommendation 8 in Kenya: Progress, Challenges and Partnership Pathways",
+        type: "Workshop note",
+        note: "#T2R forum at PBO Week, 15 April 2026",
+        fileType: "PDF",
+        fileSize: "281 KB",
+        downloadUrl: "/documents/T2R-PBO-Week-FATF-Recommendation-8-in-Kenya-Workshop-Note.pdf",
       },
       {
         resource:

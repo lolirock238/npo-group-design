@@ -16,7 +16,7 @@ function Resources({ title, rows }) {
 
             <div className="resource-item__details">
               <span>File: {row.fileType || "To be confirmed"}</span>
-              <span>Size: {row.fileSize || "To be confirmed"}</span>
+              {row.fileSize && <span>Size: {row.fileSize}</span>}
             </div>
 
             <div className="resource-item__action">

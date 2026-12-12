@@ -22,14 +22,22 @@ const SESSION_POSTS = [
   {
     tag: "5 March 2026",
     title: "Maanzoni #T2R / tri-sector session",
-    summary: "A summary of this #T2R session will be published here.",
-    outcome: "Outcome document — to be added once finalised.",
+    summary:
+      "Held in Machakos County, this session brought together civil society, financial institutions and government agencies to discuss the new Terrorist Financing Risk-Based Oversight and Monitoring Framework for NPOs. Participants stressed that risk tiers must rest on several indicators rather than geography alone, and raised the challenges facing NPOs in areas with an active terrorist presence, including bank de-risking and verifying beneficiaries in displacement settings. The session closed with shared commitments to keep developing regulation inclusively and to keep the lines of communication open.",
+    outcome: "Read the outcome report",
+    outcomeUrl:
+      "/documents/T2R-Maanzoni-Beyond-Geographical-Risks-Outcome-Report.pdf",
+    outcomeTitle: "Beyond Geographical Risks (PDF)",
   },
   {
     tag: "15 April 2026",
     title: "PBO Week #T2R session",
-    summary: "A summary of this #T2R session will be published here.",
-    outcome: "Outcome document — to be added once finalised.",
+    summary:
+      "Held during PBO Week under the theme of implementing risk-based NPO sector FATF monitoring and oversight, this forum drew 215 participants from government, the non-profit sector and the financial sector. Panellists from PBORA, FRC, BRS, the State Department for Social Protection, KBA and the Working Group discussed proportionate oversight, accountability and annual filing, bank de-risking and financial exclusion, and the risks of crowdfunding and virtual assets. The workshop note sets out recommendations for regulators, financial institutions and NPOs.",
+    outcome: "Read the workshop note",
+    outcomeUrl:
+      "/documents/T2R-PBO-Week-FATF-Recommendation-8-in-Kenya-Workshop-Note.pdf",
+    outcomeTitle: "FATF Recommendation 8 in Kenya (PDF)",
   },
   {
     tag: "22 October 2026",
@@ -147,7 +155,19 @@ function TalkToYourRegulator() {
                   {isOpen && (
                     <div className="t2r-card__content">
                       <p>{post.summary}</p>
-                      <p className="t2r-card__outcome">{post.outcome}</p>
+                      {post.outcomeUrl ? (
+                        <p className="t2r-card__outcome">
+                          <a
+                            href={post.outcomeUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            {post.outcome}: {post.outcomeTitle} ↗
+                          </a>
+                        </p>
+                      ) : (
+                        <p className="t2r-card__outcome">{post.outcome}</p>
+                      )}
                     </div>
                   )}
                 </article>

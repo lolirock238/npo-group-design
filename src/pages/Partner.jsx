@@ -1,9 +1,8 @@
 import PartnerLogos from "../components/Partner/Partner.jsx";
-import gizLogo from "../assets/partners/giz.png";
+import gizLogo from "../assets/partners/GIZ.png";
 import iclLogo from "../assets/partners/icl.png";
 
 // Donors and funders only. Working Group members live under About > Membership.
-// TODO: add the ICL logo (src/assets/partners/) and set it as `logo` below.
 const PARTNERS = [
   { name: "GIZ", logo: gizLogo, url: "https://www.giz.de/en" },
   { name: "ICL", logo: iclLogo, url: "https://ichooselife.global/" },
